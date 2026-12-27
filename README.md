@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="LM Studio 2026 logo" width="96"></p>
 <h1 align="center">LM Studio 2026</h1>
 <p align="center">Desktop app for running open-weight LLMs locally on Windows, with a chat UI, MCP tools and an OpenAI-compatible API</p>
+<p align="center"><b>LM Studio 2026 0.4.32 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -106,6 +107,14 @@ Yes. The local server is OpenAI-compatible, and Element Labs also ships the lms 
 Local chats run on the local runtime and stay on the machine. Element Labs states that its optional cloud services run with Zero Data Retention, and local use needs no account.
 
 </details>
+
+<details>
+<summary>Where can I download LM Studio 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the LM Studio 2026 0.4.32 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: lm studio 2026 free download, lm studio 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
