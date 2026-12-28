@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="LM Studio 2026 logo" width="96"></p>
 <h1 align="center">LM Studio 2026</h1>
 <p align="center">Desktop app for running open-weight LLMs locally on Windows, with a chat UI, MCP tools and an OpenAI-compatible API</p>
-<p align="center"><b>LM Studio 2026 0.4.32 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>LM Studio 2026 0.4.32 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-0.4.32-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,15 +20,16 @@ The 0.4.32 notes are maintenance rather than a feature drop: steadier LM Link co
 
 ## Screenshots
 
-![LM Studio chat window with a local model loaded and a conversation in progress](screenshots/lmstudio_chat.png)
+![LM Studio chat window with a local model loaded and a conversation in progress](screenshots/lm-studio-2026-1.png)
 
-![LM Studio MCP server editor dialog listing the installed MCP servers](screenshots/lmstudio_mcp_editor.png)
+![LM Studio MCP server editor dialog listing the installed MCP servers](screenshots/lm-studio-2026-2.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Local runtime on llama.cpp:** GGUF models run on the bundled llama.cpp engine, with automatic flash attention and load-mode selection on 0.4.32. AVX2 is required on x64 Windows, and the app also ships for Windows on ARM.
 - **Model downloader:** Search and pull quantised models from the Hugging Face catalogue inside the app. Build 2 reconnects slow or stalled transfers automatically, and an import path exists for models already on disk.
@@ -37,7 +40,14 @@ The 0.4.32 notes are maintenance rather than a feature drop: steadier LM Link co
 - **LM Link:** Serve a model loaded on one machine to another device on the network. The free tier allows five devices, with higher limits on the paid tiers.
 - **Bionic agent and voice:** The Bionic agent that ships with the app edits documents, writes code and drives computer control, with real-time speech transcription processed locally.
 
-## How it works
+## What's new in 0.4.32
+
+- **Local runtime on llama.cpp**
+- **Model downloader**
+- **Chat on tabs**
+- **Local API server**
+
+## How to install
 
 1. Press the download button on this page and save the LM Studio installer for Windows from the landing page, then run it; the installer is per-user and needs no separate runtime.
 2. Open the app, use the search in the Discover or Models view to find a GGUF model, pick a quantisation that fits the RAM and VRAM, and download it.
@@ -127,6 +137,13 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: lm studio 2026 · lm studio 2026 free download · lm studio 2026 full version · lm studio 2026 offline installer · lm studio 2026 windows 11 · lm studio 2026 windows 10 · lm studio 2026 setup · lm studio 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
