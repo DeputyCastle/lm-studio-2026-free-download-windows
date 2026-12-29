@@ -30,7 +30,6 @@ The 0.4.32 notes are maintenance rather than a feature drop: steadier LM Link co
 
 ## Features
 
-
 - **Local runtime on llama.cpp:** GGUF models run on the bundled llama.cpp engine, with automatic flash attention and load-mode selection on 0.4.32. AVX2 is required on x64 Windows, and the app also ships for Windows on ARM.
 - **Model downloader:** Search and pull quantised models from the Hugging Face catalogue inside the app. Build 2 reconnects slow or stalled transfers automatically, and an import path exists for models already on disk.
 - **Chat on tabs:** Conversations open in tabs, each with its own preset, system prompt, temperature and context length. 0.4.32 also fixes IME text composition on wrapped lines in the built-in editor and speeds up chat tab hovers.
@@ -125,7 +124,6 @@ Use the download button on this page — it opens the LM Studio 2026 0.4.32 offl
 
 </details>
 
-
 ## Notes
 
 Independent distribution. This repository publishes a standalone package assembled by independent maintainers. It is not an official release from any third-party vendor and is not sponsored, endorsed by, or affiliated with any trademark holder whose product name may be referenced in this documentation.
@@ -137,9 +135,6 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="https://software-expert.cc/download_lm-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: lm studio 2026 · lm studio 2026 free download · lm studio 2026 full version · lm studio 2026 offline installer · lm studio 2026 windows 11 · lm studio 2026 windows 10 · lm studio 2026 setup · lm studio 2026 x64*
 
 ## Credits
 
