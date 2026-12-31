@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_lm-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_lm-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 LM Studio 2026 is Element Labs' desktop application for running open-weight language models on a Windows machine. Version 0.4.32, build 3, was published on 19 December 2026. The app runs GGUF models on the llama.cpp engine, pulls weights from the Hugging Face catalogue through a built-in downloader, keeps conversations in tabs with per-chat presets, manages MCP servers, and exposes a local API that OpenAI-compatible clients can call. LM Link connects another machine over the network, so a model loaded on one PC can serve a laptop or a second desktop.
@@ -25,7 +25,7 @@ The 0.4.32 notes are maintenance rather than a feature drop: steadier LM Link co
 ![LM Studio MCP server editor dialog listing the installed MCP servers](screenshots/lm-studio-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_lm-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_lm-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -133,7 +133,7 @@ Trademarks. All product names, logos, and brands referenced in this repository a
 No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_lm-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_lm-studio-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
