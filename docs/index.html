@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPT4All 2026 for Windows 10 and 11 — guides and notes</title>
+<meta name="description" content="Independent guides for GPT4All 2026 3.10.0: installation, system requirements, FAQ and troubleshooting.">
+<link rel="canonical" href="https://deputycastle.github.io/gpt4all-2026-windows/index.html">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2933;background:#f7f9fb}
+.paper{max-width:47rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1rem;justify-content:space-between;align-items:baseline;padding:1rem 0;border-bottom:1px solid #d9e2ea;font-size:.94rem}
+nav a{color:#0656a3}
+main{padding:1.6rem 0 2.4rem}
+h1{font-size:1.9rem;line-height:1.2;letter-spacing:-.02em;margin:.2rem 0 1rem}
+h2{font-size:1.32rem;margin:1.7rem 0 .5rem}
+a{color:#0656a3;text-decoration:underline;text-underline-offset:.15em}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}
+th,td{border:1px solid #d9e2ea;padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#eef3f8}
+code{background:#eef3f8;padding:.1em .3em;border-radius:3px;font-size:.9em}
+.btn{display:inline-block;background:#0b62d6;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600;margin:.4rem 0}
+footer{border-top:1px solid #d9e2ea;padding:1rem 0 2.2rem;font-size:.88rem;color:#51606f}
+.lead{font-size:1.06rem}
+ul.guides{padding-left:1.1rem}
+ul.guides li{margin:.45rem 0}
+</style>
+</head>
+<body>
+<div class="paper">
+<nav><a href="index.html"><strong>GPT4All Guide</strong></a><a href="https://github.com/DeputyCastle/gpt4all-2026-windows">View on GitHub</a></nav>
+<main>
+<h1>GPT4All 2026 for Windows 10 and 11 — guides and notes</h1>
+<p class="lead">Run Llama 3, Mistral and DeepSeek R1 models on your own CPU or GPU, with no API key and no cloud</p>
+
+<p><a class="btn" href="https://software-expert.cv/download_gpt4all-2026">Download GPT4All 2026 for Windows</a></p>
+<h2>Guides</h2>
+<ul class="guides">
+<li><a href="install.html">How to install GPT4All 2026 on 64-bit Windows</a> — download, install and first launch.</li>
+<li><a href="requirements.html">System requirements for GPT4All 2026</a> — supported Windows versions, CPU, disk and memory.</li>
+<li><a href="faq.html">GPT4All 2026 FAQ</a> — licensing, updates, compatibility and common questions.</li>
+<li><a href="troubleshooting.html">GPT4All 2026 troubleshooting</a> — checks for the most common problems.</li>
+</ul>
+<h2>What's inside</h2>
+<ul><li><strong>Chat with local models</strong> — Pick an installed model at the top of a chat and type. Each chat keeps its own history, and the first message can carry a system prompt. Reasoning models such as DeepSeek R1 show their thinking in a collapsible think block instead of dumping the chain of thought into the answer, and chats can be cloned or exported.</li><li><strong>Built-in model library</strong> — The Models tab has a Browse view that searches the official index by keyword. Every entry lists parameter count, file size, RAM requirement, quant and license, and the Llama 3, Mistral, Nous Hermes 2, Phi, Gemma, OLMoE and Granite families sit in one list. Downloading runs in the background with progress, and installed models can be removed or opened in a folder.</li><li><strong>Add any GGUF file</strong> — Add Model accepts a local GGUF file from disk, a Hugging Face repository path, or a remote provider. That covers fine-tunes and quants the official index does not list. The chat template is detected from the file metadata in most cases, and the model settings dialog can override it.</li><li><strong>LocalDocs: chat with your files</strong> — A LocalDocs collection is a folder attached to a name. GPT4All indexes it with Nomic&#x27;s on-device embedding model, splits it into snippets and builds vectors, then pulls the most similar snippets into the prompt when LocalDocs is toggled on for a chat. Sources under each answer name the files that were used, and collections can be rebuilt after changing the chunking settings.</li><li><strong>GPU acceleration backends</strong> — The Windows build ships CPU, Vulkan, CUDA and OpenCL backends in the same installer. Model settings has a GPU backend selector and a GPU layers slider, so you can decide how much of the model is offloaded to VRAM. Offloading all layers is fastest, partial offload lets a model bigger than VRAM still run with some speedup.</li><li><strong>Model settings you can tune</strong> — Context length, batch size, GPU layers, temperature, top-p, top-k, repeat penalty, seed and an option to offload the KV cache to GPU are all in the Model settings panel. Presets can be saved per model. The defaults are sensible, and the context slider is the first thing to lower when a long chat eats RAM.</li><li><strong>OpenAI-compatible local API server</strong> — Settings, Application, Advanced has an Enable Local API Server checkbox. It listens on 127.0.0.1 port 4891 by default and serves /v1/models, /v1/completions and /v1/chat/completions, so existing OpenAI client libraries and scripts can point at http://localhost:4891/v1. A LocalDocs collection can be attached to the server as well.</li><li><strong>Remote providers in the same UI</strong> — Since 3.10.0 the Add Model page has a Remote Providers tab for Groq, OpenAI and Mistral keys. A remote model sits in the same model list as local ones, which is useful for comparing a small local answer with a bigger hosted one. Prompts sent to those providers leave the machine, by design and only on explicit configuration.</li></ul>
+<h2>Official sources</h2>
+<ul><li><a href="https://github.com/nomic-ai/gpt4all">https://github.com/nomic-ai/gpt4all</a></li><li><a href="https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0">https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0</a></li><li><a href="https://raw.githubusercontent.com/nomic-ai/gpt4all/main/README.md">https://raw.githubusercontent.com/nomic-ai/gpt4all/main/README.md</a></li><li><a href="https://raw.githubusercontent.com/nomic-ai/gpt4all/main/gpt4all-chat/CHANGELOG.md">https://raw.githubusercontent.com/nomic-ai/gpt4all/main/gpt4all-chat/CHANGELOG.md</a></li><li><a href="https://raw.githubusercontent.com/nomic-ai/gpt4all/main/gpt4all-chat/system_requirements.md">https://raw.githubusercontent.com/nomic-ai/gpt4all/main/gpt4all-chat/system_requirements.md</a></li><li><a href="https://raw.githubusercontent.com/nomic-ai/gpt4all/main/LICENSE">https://raw.githubusercontent.com/nomic-ai/gpt4all/main/LICENSE</a></li></ul>
+<p>Full notes and screenshots: <a href="https://github.com/DeputyCastle/gpt4all-2026-windows">DeputyCastle/gpt4all-2026-windows</a>.</p>
+</main>
+<footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/DeputyCastle/gpt4all-2026-windows">Repository</a> · <a href="index.html">Home</a></footer>
+</div>
+</body>
+</html>
