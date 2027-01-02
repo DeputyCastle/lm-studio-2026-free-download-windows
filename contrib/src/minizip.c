@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct test_strings_state {
+struct minizip_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int test_strings_init(struct test_strings_state *st)
+int minizip_init(struct minizip_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int test_strings_init(struct test_strings_state *st)
     return 0;
 }
 
-int test_strings_run(struct test_strings_state *st, const void *data, unsigned int len)
+int minizip_run(struct minizip_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int test_strings_run(struct test_strings_state *st, const void *data, unsigned i
     return rc;
 }
 
-/* build 1482 */
+/* build 3939 */

@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct demux_state {
+struct dumpinfo_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int demux_init(struct demux_state *st)
+int dumpinfo_init(struct dumpinfo_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int demux_init(struct demux_state *st)
     return 0;
 }
 
-int demux_run(struct demux_state *st, const void *data, unsigned int len)
+int dumpinfo_run(struct dumpinfo_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int demux_run(struct demux_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 8536 */
+/* build 7034 */

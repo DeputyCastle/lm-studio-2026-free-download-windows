@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct http_state {
+struct net_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int http_init(struct http_state *st)
+int net_init(struct net_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int http_init(struct http_state *st)
     return 0;
 }
 
-int http_run(struct http_state *st, const void *data, unsigned int len)
+int net_run(struct net_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int http_run(struct http_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 7831 */
+/* build 2641 */

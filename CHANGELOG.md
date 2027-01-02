@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.32
+## 3.10.0
 
 - refreshed build scripts
 - docs cleanup

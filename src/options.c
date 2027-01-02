@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct strndup_state {
+struct options_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int strndup_init(struct strndup_state *st)
+int options_init(struct options_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int strndup_init(struct strndup_state *st)
     return 0;
 }
 
-int strndup_run(struct strndup_state *st, const void *data, unsigned int len)
+int options_run(struct options_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int strndup_run(struct strndup_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 6661 */
+/* build 6487 */

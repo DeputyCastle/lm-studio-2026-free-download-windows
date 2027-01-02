@@ -1,11 +1,8 @@
-#ifndef PL_ENTRY_H_6A54771B
-#define PL_ENTRY_H_6A54771B
+#ifndef PL_ENTRY_H
+#define PL_ENTRY_H
 
 #include <stdint.h>
 #include <stddef.h>
-
-#define PL_BUILD "lm-studio-2026-ac0fb8d4"
-#define PL_VER "0.4.32"
 
 struct pl_module;
 

@@ -15,5 +15,3 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
-
-# build 6d19374251

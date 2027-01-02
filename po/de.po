@@ -14,5 +14,3 @@ msgstr ""
 
 msgid "About"
 msgstr ""
-
-# build da05b8a58b
