@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPT4All 2026 FAQ</title>
+<meta name="description" content="Frequently asked questions about GPT4All 2026 3.10.0.">
+<link rel="canonical" href="https://deputycastle.github.io/gpt4all-2026-windows/faq.html">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#1f2933;background:#f7f9fb}
+.paper{max-width:47rem;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;gap:1rem;justify-content:space-between;align-items:baseline;padding:1rem 0;border-bottom:1px solid #d9e2ea;font-size:.94rem}
+nav a{color:#0656a3}
+main{padding:1.6rem 0 2.4rem}
+h1{font-size:1.9rem;line-height:1.2;letter-spacing:-.02em;margin:.2rem 0 1rem}
+h2{font-size:1.32rem;margin:1.7rem 0 .5rem}
+a{color:#0656a3;text-decoration:underline;text-underline-offset:.15em}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}
+th,td{border:1px solid #d9e2ea;padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:#eef3f8}
+code{background:#eef3f8;padding:.1em .3em;border-radius:3px;font-size:.9em}
+.btn{display:inline-block;background:#0b62d6;color:#fff;padding:.6rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:600;margin:.4rem 0}
+footer{border-top:1px solid #d9e2ea;padding:1rem 0 2.2rem;font-size:.88rem;color:#51606f}
+.lead{font-size:1.06rem}
+ul.guides{padding-left:1.1rem}
+ul.guides li{margin:.45rem 0}
+</style>
+</head>
+<body>
+<div class="paper">
+<nav><a href="index.html"><strong>GPT4All Guide</strong></a><a href="https://github.com/DeputyCastle/gpt4all-2026-windows">View on GitHub</a></nav>
+<main>
+<h1>GPT4All 2026 FAQ</h1>
+<p class="lead">Answers to the most common questions about GPT4All 2026 3.10.0 on Windows.</p>
+<h2>Is GPT4All free?</h2>
+<p>The application is free and open source under the MIT license, and it installs no paid tier. Models are separate downloads with their own licenses: Llama 3 carries the Meta Llama 3 Community License, some fine-tunes such as Nous Hermes 2 are Apache-2.0 or MIT, and a few research models forbid commercial use. Check the license line on the model card before commercial work.</p><h2>Which version is current?</h2>
+<p>v3.10.0, released on 24 February 2025 with installers dated the 25th. It added a Remote Providers tab for Groq, OpenAI and Mistral, CUDA compute 5.0 GPU support, the Granite non-MoE architecture, better OLMoE and Granite 3.1 chat templates and crash fixes. The previous releases, 3.9.0 and 3.8.0, fixed LocalDocs with reasoning models and added DeepSeek R1 distill support with think tags.</p><h2>Do I need a GPU?</h2>
+<p>No. GPT4All was built to run on CPU, and the minimum spec is an old dual-core with 16 GB RAM. A GPU makes it much faster: with an 8 GB card, an 8B Q4 model offloaded fully can be several times quicker than CPU. The Settings panel lets you choose the Vulkan, CUDA or OpenCL backend and how many layers to offload.</p><h2>How much RAM does a model need?</h2>
+<p>Roughly the file size plus a little for context. A Q4 8B model is about 4.5 to 5 GB on disk and needs around 6 to 8 GB free; a Q4 3B is around 2 GB and fits an 8 GB machine. Long context and the KV cache add more, so lower context length to 2K-4K on tight RAM and leave the KV cache off the GPU.</p><h2>Where are models and chats stored?</h2>
+<p>Under the user profile, in the GPT4All application data folder, with models in a models subfolder and chat databases alongside. The exact path is shown in Settings, Application. Copying that folder to another machine brings your models and history with it, and deleting the folder resets the app.</p><h2>Is there an API?</h2>
+<p>Yes. Settings, Application, Advanced, Enable Local API Server starts an OpenAI-compatible endpoint at http://localhost:4891/v1 with /models, /completions and /chat/completions. Any OpenAI client can be pointed at that base URL with a dummy key. It is localhost only and plain HTTP, and it can pull from a LocalDocs collection if you turn that on.</p><h2>How do I chat with my own documents?</h2>
+<p>Open LocalDocs, add a collection, point it at a folder and wait for Ready. Then toggle LocalDocs in the chat input. The app embeds the files locally with Nomic&#x27;s on-device embedding model and inserts matching snippets into the prompt. Each answer lists its sources, and if a PDF returns nothing the file likely has no text layer and needs OCR first.</p><h2>Which models run best on a normal laptop?</h2>
+<p>Stick to Q4 quantizations of 3B to 8B models. Llama 3 Instruct 8B, Mistral 7B Instruct, Phi-3 Mini, Gemma 2 2B/9B and Nous Hermes 2 Mistral are the ones that fit comfortably. The model card lists RAM required, and the app warns when a model is bigger than available memory. DeepSeek R1 distills answer more slowly because they write a reasoning block first.</p><h2>Can GPT4All use my GPU with CUDA?</h2>
+<p>Yes, as long as the installer detected a supported NVIDIA card. Open Model settings for the model, set the backend to CUDA or Vulkan, then increase GPU layers. 3.10.0 lowered the CUDA floor to compute capability 5.0, which brings GTX 750-class cards into support. If you get an immediate crash, drop back to CPU and update the NVIDIA driver.</p><h2>Does it work completely offline?</h2>
+<p>After you download a model, yes. Chat, LocalDocs indexing and the API server all run on local files. Downloading a model and using the Remote Providers tab need network access. Settings has a toggle to disable network access entirely, which also hides the model browser.</p><h2>The app crashes or shows a black window on start. What now?</h2>
+<p>Check the graphics driver first, since the interface is Qt Quick and needs a working OpenGL or Direct3D path. Launch with the CPU backend by deleting the backend entry in the settings file, or reinstall over the existing version. On Windows on ARM, use the ARM installer rather than the x64 one. For model crashes, lower context length and batch size; the console log in the data folder names the failing component.</p><h2>Which license applies to the app and the code?</h2>
+<p>The GPT4All repository and the chat application are MIT licensed. Bundled llama.cpp is also MIT. Model weights are not covered: Llama 3 is under the Meta Llama 3 Community License, Mistral models under Apache-2.0, and some community fine-tunes carry non-commercial terms. The model card in the app shows the license before download.</p>
+<p>Still stuck? See <a href="troubleshooting.html">troubleshooting</a> or the <a href="https://github.com/DeputyCastle/gpt4all-2026-windows">repository</a>.</p>
+</main>
+<footer>Independent documentation. Product names and trademarks belong to their respective owners. <a href="https://github.com/DeputyCastle/gpt4all-2026-windows">Repository</a> · <a href="index.html">Home</a></footer>
+</div>
+</body>
+</html>
